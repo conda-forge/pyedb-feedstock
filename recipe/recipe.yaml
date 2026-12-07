@@ -1,6 +1,6 @@
 context:
   name: "pyedb"
-  version: "0.88.0"
+  version: "0.89.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyedb-${{ version }}.tar.gz
-  sha256: 51985be03a017cf73e90dcd8eaf650ebe5d6f57edfad6da38ad6e6d6c1189b2b
+  sha256: aa67e8c10b31e8c4e6da2904a4a4b6153a613a8767da316c7936bb4a8b7ed6df
 
 build:
   noarch: python
